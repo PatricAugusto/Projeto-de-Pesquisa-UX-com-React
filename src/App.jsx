@@ -1,16 +1,22 @@
-import styled from 'styled-components';
-import Header from './components/Header.jsx'
-
-const ContainerPrincipal = styled.div`
- 
-`;
+import Header from './components/Header';
+import Intro from './components/Intro';
+import Pesquisa from './components/Pesquisa';
+import Personas from './components/Personas';
+import Jornada from './components/Jornada';
+import Footer from './components/Footer';
+import GlobalStyle from './GlobalStyle';
 
 function App() {
   return (
-    <ContainerPrincipal>
-      <Header />
-      <h1>Portfólio de Pesquisa UX</h1>
-    </ContainerPrincipal>
+    <>
+      <GlobalStyle />
+        <Header />
+        <Intro />
+        <Pesquisa />
+        <Personas />
+        <Jornada />
+        <Footer />
+    </>
   );
 }
 
